@@ -12,7 +12,7 @@ class Applinks(godot: Godot): GodotPlugin(godot) {
     @UsedByGodot
     fun getData(): String? {
         val url = getActivity()?.intent?.dataString
-        getActivity()?.intent.data = null
+        getActivity()?.intent?.data = null
         return url
     }
 }
